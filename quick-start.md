@@ -13,12 +13,7 @@ python server.py
 
 ### 2. 集成启动脚本
 ```powershell
-.an-file-server-launcher.ps1
-```
-
-### 3. 初始化并运行
-```powershell
-.nitialize-server.ps1
+lan-file-server-launcher.ps1
 ```
 
 ## 首次使用

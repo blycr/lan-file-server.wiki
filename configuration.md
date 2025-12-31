@@ -15,6 +15,7 @@ LAN文件服务器使用JSON格式的配置文件，包含服务器配置、认�
     "port": 8000,
     "max_concurrent_threads": 10,
     "share_dir": "C:\\Path\\To\\Your\\Share\\Directory",
+    "ssl_enabled": false,
     "ssl_cert_file": "",
     "ssl_key_file": "",
     "failed_auth_limit": 5,
@@ -31,8 +32,7 @@ LAN文件服务器使用JSON格式的配置文件，包含服务器配置、认�
   "caching": {
     "index_cache_size": 1000,
     "search_cache_size": 500,
-    "update_interval": 300,
-    "enable_sqlite_index": true
+    "update_interval": 300
   },
   "auth": {
     "username": "admin",
@@ -56,8 +56,9 @@ LAN文件服务器使用JSON格式的配置文件，包含服务器配置、认�
 |port|服务器监听端口|8000|1-65535|
 |max_concurrent_threads|最大并发线程数|10|1-100|
 |share_dir|共享目录路径|用户文档目录|绝对路径|
-|ssl_cert_file|SSL证书文件路径|空字符串|文件路径|
-|ssl_key_file|SSL私钥文件路径|空字符串|文件路径|
+|ssl_enabled|是否启用SSL/TLS加密|true|true, false|
+|ssl_cert_file|SSL证书文件路径|ssl_cert.pem|文件路径|
+|ssl_key_file|SSL私钥文件路径|ssl_key.pem|文件路径|
 |failed_auth_limit|连续认证失败次数限制|5|1-100|
 |failed_auth_block_time|认证失败后IP封禁时间（秒）|300|60-3600|
 |session_timeout|会话超时时间（秒）|86400|60-2592000|
@@ -82,7 +83,6 @@ LAN文件服务器使用JSON格式的配置文件，包含服务器配置、认�
 |index_cache_size|索引缓存大小|1000|100-10000|
 |search_cache_size|搜索结果缓存大小|500|100-5000|
 |update_interval|缓存更新间隔（秒）|300|60-3600|
-|enable_sqlite_index|是否启用SQLite索引|true|true, false|
 
 #### auth 部分
 
