@@ -35,7 +35,8 @@ LAN文件服务器使用JSON格式的配置文件，包含服务器配置、认�
     "update_interval": 300
   },
   "auth": {
-    "username": "admin"
+    "username": "admin",
+    "password": "password"
   },
   "whitelist": {
     "image": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".webp"],
@@ -87,6 +88,7 @@ LAN文件服务器使用JSON格式的配置文件，包含服务器配置、认�
 |配置项|说明|默认值|可选值|
 |---|---|---|---|
 |username|登录用户名|admin|字符串|
+|password|登录密码|password|字符串|
 
 #### whitelist 部分
 
