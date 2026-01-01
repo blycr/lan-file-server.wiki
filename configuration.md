@@ -35,9 +35,7 @@ LAN文件服务器使用JSON格式的配置文件，包含服务器配置、认�
     "update_interval": 300
   },
   "auth": {
-    "username": "admin",
-    "password_hash": "your_password_hash",
-    "salt": "your_salt"
+    "username": "admin"
   },
   "whitelist": {
     "image": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".webp"],
@@ -89,8 +87,6 @@ LAN文件服务器使用JSON格式的配置文件，包含服务器配置、认�
 |配置项|说明|默认值|可选值|
 |---|---|---|---|
 |username|登录用户名|admin|字符串|
-|password_hash|密码哈希值|空字符串|PBKDF2-HMAC-SHA256哈希值|
-|salt|密码盐值|空字符串|32位随机字符串|
 
 #### whitelist 部分
 

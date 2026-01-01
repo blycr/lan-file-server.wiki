@@ -1,7 +1,4 @@
 * [首页](Home)
-* 项目文档
-  * [用户需求规格说明书](user-requirements)
-  * [技术需求规格说明书](technical-requirements)
 * [快速开始](quick-start)
 * [配置说明](configuration)
 * [使用指南](usage-guide)
